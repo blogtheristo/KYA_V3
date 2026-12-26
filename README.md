@@ -63,4 +63,16 @@ The specification is open so that anyone can check what an agent is allowed to d
 | `images/`                           | KYA v3 illustrations                                                    |
 | `scripts/check-public-boundary.mjs` | CI check that keeps implementation out of this repository               |
 
+## Related repositories
+
+| Repository | Relation |
+| --- | --- |
+| [`DWS_Vault_V1`](https://github.com/blogtheristo/DWS_Vault_V1) | Open principles for the secrets behind an agent's rights |
+
+## Updates
+
+Dependabot proposes updates to the CI actions every week as pull requests. Everything changes by
+pull request only; nothing is merged automatically. Changes to the specification are listed in
+`CHANGELOG.md`.
+
 Related open principles: [DWS Vault V1](https://github.com/blogtheristo/DWS_Vault_V1) — how the secrets behind an agent's rights are held.
